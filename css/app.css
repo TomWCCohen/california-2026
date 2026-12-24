@@ -121,3 +121,8 @@ input:not([type=checkbox]),textarea,.f select{width:100%;font-size:16px;padding:
 .leg-h>div{padding:12px 15px;font:800 27px/1 var(--disp);text-shadow:0 1px 5px rgba(50,15,30,.65)}.leg-h div span{display:block;opacity:1;font:700 13px/1.3 var(--body);margin-top:4px}
 .roadstrip{display:block;width:100%;max-width:420px;margin:26px auto -8px}
 .tile svg{width:42px;height:42px;margin:-3px 0 0 -3px}
+/* icônes maison */
+.emj{width:1.4em;height:1.4em;vertical-align:-.34em;flex:none;--k:#86B8B4;--w:#12707F}.emj .k{fill:var(--k)}.emj .w{fill:var(--w)}.emj .ws{stroke:var(--w)}
+.wx .emj{--k:#FFF4E0;--w:#A9DEDA}.wx .ic .emj{width:62px;height:62px;display:block}.wx .parts .emj{width:28px;height:28px;margin:3px 0}
+.wrow .emj{width:24px;height:24px}.wrow .wr .emj{width:15px;height:15px;vertical-align:-.2em}.exp .emj{width:27px;height:27px;display:block}.catpick .emj{width:31px;height:31px;display:block}.dayc small .emj{width:19px;height:19px;vertical-align:-.4em}
+.gly{width:1em;height:1em;vertical-align:-.12em}.pin .gly{width:15px;height:15px;display:block}
