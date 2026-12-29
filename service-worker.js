@@ -1,6 +1,6 @@
 /* Réseau d'abord (3 s max), sinon la copie du téléphone : les mises à jour
    arrivent dès l'ouverture, et tout marche hors ligne. */
-const CACHE = "california2026-89a83770be";
+const CACHE = "california2026-fd90694056";
 const TILES = "california2026-tuiles", MAX_TILES = 500;
 const SHELL = ["./","./index.html","./manifest.json","./css/app.css","./verrou.js","./app.enc","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u,{cache:"reload"})))).then(() => self.skipWaiting())));
