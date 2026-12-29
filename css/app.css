@@ -143,3 +143,4 @@ input:not([type=checkbox]),textarea,.f select{width:100%;font-size:16px;padding:
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:11px}.two>div+div{border-left:1.5px solid var(--line);padding-left:14px}.two strong{display:block;font:800 31px/1.1 var(--disp)}.two+.pb+p{margin-top:7px}
 .fold{margin-top:12px}.fold summary{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 16px;border-radius:16px;background:var(--dune);font-weight:700;cursor:pointer;list-style:none}.fold summary::-webkit-details-marker{display:none}.fold .card{margin-top:8px}.dh{display:flex;justify-content:space-between;padding:12px 0 6px}
 .bg em{white-space:nowrap}
+.bigd.tot strong{font-size:44px}
